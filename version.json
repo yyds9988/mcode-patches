@@ -1,23 +1,32 @@
 {
-  "versionCode": 2026121525,
-  "versionName": "1.7.24-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0",
+  "versionCode": 2026121526,
+  "versionName": "1.7.25-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121525-to-vc2026121526.vcdiff.b64.part0",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121525-to-vc2026121526.vcdiff.b64.part0"
   ],
-  "patchSizeBytes": 480344,
-  "sha256": "2c4882cd957a1d200ddbb651da5cc0532c6a33dd4c87682d19a12c77a62c42b9",
-  "sizeBytes": 293596274,
-  "notes": "v25: 修:mcode服务拉不起来(停服务对齐原版stopService不再造进程自杀,管道经启动Intent传入不再Binder transact,启动异常全带文案)",
+  "patchSizeBytes": 1169960,
+  "sha256": "cf8e81d0d09e01f471c990d70ca1d0f73ac1f2b7f96af3fbac5f6a464c65d557",
+  "sizeBytes": 293601342,
+  "notes": "v26: 检查更新改多源拉清单(raw/jsDelivr/GitHub API取最高版本,单源CDN缓存旧清单不再误报已是最新),已是最新时显示清单版本与来源;含v25的mcode服务拉起修复",
   "patches": [
     {
       "fromVersionCode": 2026121524,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121526.vcdiff.b64.part0",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121526.vcdiff.b64.part0"
       ],
-      "patchSizeBytes": 480344,
-      "sha256": "2c4882cd957a1d200ddbb651da5cc0532c6a33dd4c87682d19a12c77a62c42b9"
+      "patchSizeBytes": 1226932,
+      "sha256": "cf8e81d0d09e01f471c990d70ca1d0f73ac1f2b7f96af3fbac5f6a464c65d557"
+    },
+    {
+      "fromVersionCode": 2026121525,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121525-to-vc2026121526.vcdiff.b64.part0",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121525-to-vc2026121526.vcdiff.b64.part0"
+      ],
+      "patchSizeBytes": 1169960,
+      "sha256": "cf8e81d0d09e01f471c990d70ca1d0f73ac1f2b7f96af3fbac5f6a464c65d557"
     }
   ]
 }
