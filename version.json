@@ -1,71 +1,25 @@
 {
-  "versionCode": 2026121511,
-  "versionName": "1.7.10-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part0",
+  "versionCode": 2026121512,
+  "versionName": "1.7.11-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part0",
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part1",
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part2",
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part3",
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part4",
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part5"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part1"
   ],
-  "patchSizeBytes": 8533200,
-  "sha256": "03fe4638b6d9dbc86f63e16d887a07b15eb2000f60f0f5bf14e7d5cd7c8a3eb8",
-  "sizeBytes": 297920524,
-  "notes": "修检查更新拉到 CDN 旧清单（清单改走 raw 地址）；引擎进程被杀后发消息自动拉起重连",
+  "patchSizeBytes": 2626104,
+  "sha256": "fc313059ab48de518447931665b0de671d3a332ce4a162e3a4efdd26bb9b1a62",
+  "sizeBytes": 293553962,
+  "notes": "修 session/new 引擎进程结束：引擎解压加锁校验原子换入并强制干净重解压、前台服务保活、旧进程清理、死后自愈重试、错误带退出码和引擎日志尾巴",
   "patches": [
     {
-      "fromVersionCode": 2026121510,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121510-to-vc2026121511.vcdiff.b64.r2part0",
+      "fromVersionCode": 2026121511,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121510-to-vc2026121511.vcdiff.b64.r2part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121510-to-vc2026121511.vcdiff.b64.r2part1"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part1"
       ],
-      "patchSizeBytes": 2618096,
-      "sha256": "03fe4638b6d9dbc86f63e16d887a07b15eb2000f60f0f5bf14e7d5cd7c8a3eb8"
-    },
-    {
-      "fromVersionCode": 2026121509,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part0",
-      "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part1",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part2",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part3",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part4",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121511.vcdiff.b64.r2part5"
-      ],
-      "patchSizeBytes": 8533200,
-      "sha256": "03fe4638b6d9dbc86f63e16d887a07b15eb2000f60f0f5bf14e7d5cd7c8a3eb8"
-    },
-    {
-      "fromVersionCode": 2026121508,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121511.vcdiff.b64.r2part0",
-      "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121511.vcdiff.b64.r2part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121511.vcdiff.b64.r2part1",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121511.vcdiff.b64.r2part2",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121511.vcdiff.b64.r2part3",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121511.vcdiff.b64.r2part4",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121511.vcdiff.b64.r2part5"
-      ],
-      "patchSizeBytes": 8434520,
-      "sha256": "03fe4638b6d9dbc86f63e16d887a07b15eb2000f60f0f5bf14e7d5cd7c8a3eb8"
-    },
-    {
-      "fromVersionCode": 2026121507,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121511.vcdiff.b64.r2part0",
-      "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121511.vcdiff.b64.r2part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121511.vcdiff.b64.r2part1",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121511.vcdiff.b64.r2part2",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121511.vcdiff.b64.r2part3",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121511.vcdiff.b64.r2part4",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121511.vcdiff.b64.r2part5"
-      ],
-      "patchSizeBytes": 8434508,
-      "sha256": "03fe4638b6d9dbc86f63e16d887a07b15eb2000f60f0f5bf14e7d5cd7c8a3eb8"
+      "patchSizeBytes": 2626104,
+      "sha256": "fc313059ab48de518447931665b0de671d3a332ce4a162e3a4efdd26bb9b1a62"
     }
   ]
 }
