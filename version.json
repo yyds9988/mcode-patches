@@ -18,6 +18,15 @@
       ],
       "patchSizeBytes": 901076,
       "sha256": "84e5541da19e5721e9bc6d4c4ff260896293a77656e09fd2f4bc72b96a6053a3"
+    },
+    {
+      "fromVersionCode": 2026121507,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121509.vcdiff.b64.part0",
+      "patchParts": [
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121509.vcdiff.b64.part0"
+      ],
+      "patchSizeBytes": 901288,
+      "sha256": "84e5541da19e5721e9bc6d4c4ff260896293a77656e09fd2f4bc72b96a6053a3"
     }
   ]
 }
