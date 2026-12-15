@@ -1,9 +1,9 @@
 {
   "versionCode": 2026121524,
   "versionName": "1.7.23-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0"
   ],
   "patchSizeBytes": 488668,
   "sha256": "63b55aba14bc2760e0c440269f304ded64334143aa7a159d62051eb38f2193f3",
@@ -12,9 +12,9 @@
   "patches": [
     {
       "fromVersionCode": 2026121523,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0"
       ],
       "patchSizeBytes": 488668,
       "sha256": "63b55aba14bc2760e0c440269f304ded64334143aa7a159d62051eb38f2193f3"
