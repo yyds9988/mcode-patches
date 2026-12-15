@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121518,
-  "versionName": "1.7.17-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0",
+  "versionCode": 2026121519,
+  "versionName": "1.7.18-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121518-to-vc2026121519.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121518-to-vc2026121519.vcdiff.b64.part0"
   ],
-  "patchSizeBytes": 573680,
-  "sha256": "6798f8f478736c603f429b6117b1dc803c5eb265ddace03a8be7a87612a22464",
-  "sizeBytes": 293571798,
-  "notes": "修 session/new 139：关 V8 后台线程、限 libuv 线程池、跳过 models 目录解压、官方 TLS 拦截",
+  "patchSizeBytes": 296976,
+  "sha256": "00438691d8e6eb019fa1fa06c0642f0a8c88a8c279b38a6bcf855c795b7f76b5",
+  "sizeBytes": 293572198,
+  "notes": "修 session/new 139：fetch/net/tls 三层拦官方同步（v18 tls 补丁 ESM 只读从未生效）",
   "patches": [
     {
-      "fromVersionCode": 2026121517,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0",
+      "fromVersionCode": 2026121518,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121518-to-vc2026121519.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121518-to-vc2026121519.vcdiff.b64.part0"
       ],
-      "patchSizeBytes": 573680,
-      "sha256": "6798f8f478736c603f429b6117b1dc803c5eb265ddace03a8be7a87612a22464"
+      "patchSizeBytes": 296976,
+      "sha256": "00438691d8e6eb019fa1fa06c0642f0a8c88a8c279b38a6bcf855c795b7f76b5"
     }
   ]
 }
