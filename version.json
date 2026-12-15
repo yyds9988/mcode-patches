@@ -1,25 +1,23 @@
 {
-  "versionCode": 2026121512,
-  "versionName": "1.7.11-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
+  "versionCode": 2026121513,
+  "versionName": "1.7.12-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part1"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0"
   ],
-  "patchSizeBytes": 2626104,
-  "sha256": "fc313059ab48de518447931665b0de671d3a332ce4a162e3a4efdd26bb9b1a62",
-  "sizeBytes": 293553962,
-  "notes": "修 session/new 引擎进程结束：引擎解压加锁校验原子换入并强制干净重解压、前台服务保活、旧进程清理、死后自愈重试、错误带退出码和引擎日志尾巴",
+  "patchSizeBytes": 462528,
+  "sha256": "ddeded763ba34f502fbae2f17bb12e790a0cb2251f4b711c0e6997c7be46788e",
+  "sizeBytes": 293554518,
+  "notes": "修 session/new 引擎原生崩（退出码139）：关 V8 JIT 降级启动（wasm 走解释器，WebAssembly 还在），崩过一次记住之后直接降级；堆上限对齐原版",
   "patches": [
     {
-      "fromVersionCode": 2026121511,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
+      "fromVersionCode": 2026121512,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part0",
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121511-to-vc2026121512.vcdiff.b64.r3part1"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0"
       ],
-      "patchSizeBytes": 2626104,
-      "sha256": "fc313059ab48de518447931665b0de671d3a332ce4a162e3a4efdd26bb9b1a62"
+      "patchSizeBytes": 462528,
+      "sha256": "ddeded763ba34f502fbae2f17bb12e790a0cb2251f4b711c0e6997c7be46788e"
     }
   ]
 }
