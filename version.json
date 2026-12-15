@@ -1,32 +1,57 @@
 {
-  "versionCode": 2026121509,
-  "versionName": "1.7.8-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121509.vcdiff.b64.part0",
+  "versionCode": 2026121510,
+  "versionName": "1.7.9-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121509.vcdiff.b64.part0"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part0",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part1",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part2",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part3",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part4"
   ],
-  "patchSizeBytes": 901076,
-  "sha256": "84e5541da19e5721e9bc6d4c4ff260896293a77656e09fd2f4bc72b96a6053a3",
-  "sizeBytes": 294774540,
-  "notes": "修聊天选不了模型：模型目录接本地后端，按钮显示已配模型；xing4.1-preview 上下文1048576/最大输出131072",
+  "patchSizeBytes": 6201772,
+  "sha256": "b6bfd48d5d76d7541657fc7e4328ce636ba7178ae60fcf85ad4954debfd0d5b8",
+  "sizeBytes": 293536854,
+  "notes": "修发消息 session/new 失败：安卓拒绝硬链接(EACCES)，引擎发布文件回退独占拷贝",
   "patches": [
     {
-      "fromVersionCode": 2026121508,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121509.vcdiff.b64.part0",
+      "fromVersionCode": 2026121509,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121509.vcdiff.b64.part0"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121509-to-vc2026121510.vcdiff.b64.part4"
       ],
-      "patchSizeBytes": 901076,
-      "sha256": "84e5541da19e5721e9bc6d4c4ff260896293a77656e09fd2f4bc72b96a6053a3"
+      "patchSizeBytes": 6201772,
+      "sha256": "b6bfd48d5d76d7541657fc7e4328ce636ba7178ae60fcf85ad4954debfd0d5b8"
+    },
+    {
+      "fromVersionCode": 2026121508,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121510.vcdiff.b64.part0",
+      "patchParts": [
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121510.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121510.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121510.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121510.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121508-to-vc2026121510.vcdiff.b64.part4"
+      ],
+      "patchSizeBytes": 6437660,
+      "sha256": "b6bfd48d5d76d7541657fc7e4328ce636ba7178ae60fcf85ad4954debfd0d5b8"
     },
     {
       "fromVersionCode": 2026121507,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121509.vcdiff.b64.part0",
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121510.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121509.vcdiff.b64.part0"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121510.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121510.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121510.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121510.vcdiff.b64.part3",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121507-to-vc2026121510.vcdiff.b64.part4"
       ],
-      "patchSizeBytes": 901288,
-      "sha256": "84e5541da19e5721e9bc6d4c4ff260896293a77656e09fd2f4bc72b96a6053a3"
+      "patchSizeBytes": 6437748,
+      "sha256": "b6bfd48d5d76d7541657fc7e4328ce636ba7178ae60fcf85ad4954debfd0d5b8"
     }
   ]
 }
