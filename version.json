@@ -1,23 +1,29 @@
 {
-  "versionCode": 2026121513,
-  "versionName": "1.7.12-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0",
+  "versionCode": 2026121514,
+  "versionName": "1.7.13-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part0",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part1",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part2",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part3"
   ],
-  "patchSizeBytes": 462528,
-  "sha256": "ddeded763ba34f502fbae2f17bb12e790a0cb2251f4b711c0e6997c7be46788e",
-  "sizeBytes": 293554518,
-  "notes": "修 session/new 引擎原生崩（退出码139）：关 V8 JIT 降级启动（wasm 走解释器，WebAssembly 还在），崩过一次记住之后直接降级；堆上限对齐原版",
+  "patchSizeBytes": 5944504,
+  "sha256": "58f773f5d0b91754541adc374541683f29781b8a30ea861b6cf30e25234f05cf",
+  "sizeBytes": 293558878,
+  "notes": "修 session/new 引擎原生崩139：子进程原生栈放大64MB+JS栈2048、es-module-lexer换纯JS绕开wasm、undici关SIMD wasm、降级flag默认开、诊断预载带argv/栈上限/wasm里程碑/心跳，错误文案带阶段+argv+stderr原文",
   "patches": [
     {
-      "fromVersionCode": 2026121512,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0",
+      "fromVersionCode": 2026121513,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121512-to-vc2026121513.vcdiff.b64.part0"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part1",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part2",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121513-to-vc2026121514.vcdiff.b64.part3"
       ],
-      "patchSizeBytes": 462528,
-      "sha256": "ddeded763ba34f502fbae2f17bb12e790a0cb2251f4b711c0e6997c7be46788e"
+      "patchSizeBytes": 5944504,
+      "sha256": "58f773f5d0b91754541adc374541683f29781b8a30ea861b6cf30e25234f05cf"
     }
   ]
 }
