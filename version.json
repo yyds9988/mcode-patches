@@ -1,32 +1,23 @@
 {
-  "versionCode": 2026121517,
-  "versionName": "1.7.16-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121515-to-vc2026121517.vcdiff.b64.part0",
+  "versionCode": 2026121518,
+  "versionName": "1.7.17-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121515-to-vc2026121517.vcdiff.b64.part0"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0"
   ],
-  "patchSizeBytes": 630416,
-  "sha256": "95e0754f101d92a15a14878049c3f65fe5410fda1d7e5a86730f481a4f15d622",
-  "sizeBytes": 293569602,
-  "notes": "修 session/new 139：关 Bunny（移走 bunny 库+enabled:false）、fs.watch 打桩、插件同步 DNS 拦截、statement/fs 异步打点",
+  "patchSizeBytes": 573680,
+  "sha256": "6798f8f478736c603f429b6117b1dc803c5eb265ddace03a8be7a87612a22464",
+  "sizeBytes": 293571798,
+  "notes": "修 session/new 139：关 V8 后台线程、限 libuv 线程池、跳过 models 目录解压、官方 TLS 拦截",
   "patches": [
     {
-      "fromVersionCode": 2026121515,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121515-to-vc2026121517.vcdiff.b64.part0",
+      "fromVersionCode": 2026121517,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121515-to-vc2026121517.vcdiff.b64.part0"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121517-to-vc2026121518.vcdiff.b64.part0"
       ],
-      "patchSizeBytes": 630416,
-      "sha256": "95e0754f101d92a15a14878049c3f65fe5410fda1d7e5a86730f481a4f15d622"
-    },
-    {
-      "fromVersionCode": 2026121516,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121516-to-vc2026121517.vcdiff.b64.part0",
-      "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121516-to-vc2026121517.vcdiff.b64.part0"
-      ],
-      "patchSizeBytes": 437176,
-      "sha256": "95e0754f101d92a15a14878049c3f65fe5410fda1d7e5a86730f481a4f15d622"
+      "patchSizeBytes": 573680,
+      "sha256": "6798f8f478736c603f429b6117b1dc803c5eb265ddace03a8be7a87612a22464"
     }
   ]
 }
