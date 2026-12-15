@@ -1,23 +1,25 @@
 {
-  "versionCode": 2026121520,
-  "versionName": "1.7.19-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121519-to-vc2026121520.vcdiff.b64.part0",
+  "versionCode": 2026121521,
+  "versionName": "1.7.20-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121520-to-vc2026121521.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121519-to-vc2026121520.vcdiff.b64.part0"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121520-to-vc2026121521.vcdiff.b64.part0",
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121520-to-vc2026121521.vcdiff.b64.part1"
   ],
-  "patchSizeBytes": 469560,
-  "sha256": "39f0df04edde9fe7939d105a441804a07800b71afdf3711e45e8e13ff85aa8e3",
-  "sizeBytes": 293571818,
-  "notes": "修 session/new 139：堆上限降 512MB、正则解释执行（关正则 JIT）、原生栈对齐原版 16MB",
+  "patchSizeBytes": 1994824,
+  "sha256": "848ed55609799fbde5adfb79951d58ec4d4e563792b7bb16d09365d236b9c0d1",
+  "sizeBytes": 293573442,
+  "notes": "真 --jitless（原版熔断配置）+ fetch 垫片绕 undici llhttp wasm，修 session/new 139",
   "patches": [
     {
-      "fromVersionCode": 2026121519,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121519-to-vc2026121520.vcdiff.b64.part0",
+      "fromVersionCode": 2026121520,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121520-to-vc2026121521.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121519-to-vc2026121520.vcdiff.b64.part0"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121520-to-vc2026121521.vcdiff.b64.part0",
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121520-to-vc2026121521.vcdiff.b64.part1"
       ],
-      "patchSizeBytes": 469560,
-      "sha256": "39f0df04edde9fe7939d105a441804a07800b71afdf3711e45e8e13ff85aa8e3"
+      "patchSizeBytes": 1994824,
+      "sha256": "848ed55609799fbde5adfb79951d58ec4d4e563792b7bb16d09365d236b9c0d1"
     }
   ]
 }
