@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121524,
-  "versionName": "1.7.23-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0",
+  "versionCode": 2026121525,
+  "versionName": "1.7.24-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0"
   ],
-  "patchSizeBytes": 488668,
-  "sha256": "63b55aba14bc2760e0c440269f304ded64334143aa7a159d62051eb38f2193f3",
-  "sizeBytes": 293592126,
-  "notes": "v24: mcode引擎改进程内Node(:mcode进程NodeRuntime,同原版:engine机制),不再exec子进程",
+  "patchSizeBytes": 480344,
+  "sha256": "2c4882cd957a1d200ddbb651da5cc0532c6a33dd4c87682d19a12c77a62c42b9",
+  "sizeBytes": 293596274,
+  "notes": "v25: 修:mcode服务拉不起来(停服务对齐原版stopService不再造进程自杀,管道经启动Intent传入不再Binder transact,启动异常全带文案)",
   "patches": [
     {
-      "fromVersionCode": 2026121523,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0",
+      "fromVersionCode": 2026121524,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121523-to-vc2026121524.vcdiff.b64.part0"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121524-to-vc2026121525.vcdiff.b64.part0"
       ],
-      "patchSizeBytes": 488668,
-      "sha256": "63b55aba14bc2760e0c440269f304ded64334143aa7a159d62051eb38f2193f3"
+      "patchSizeBytes": 480344,
+      "sha256": "2c4882cd957a1d200ddbb651da5cc0532c6a33dd4c87682d19a12c77a62c42b9"
     }
   ]
 }
