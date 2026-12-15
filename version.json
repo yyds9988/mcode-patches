@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121522,
-  "versionName": "1.7.21-mod",
-  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121521-to-vc2026121522.vcdiff.b64.part0",
+  "versionCode": 2026121523,
+  "versionName": "1.7.22-mod",
+  "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121522-to-vc2026121523.vcdiff.b64.part0",
   "patchParts": [
-    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121521-to-vc2026121522.vcdiff.b64.part0"
+    "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121522-to-vc2026121523.vcdiff.b64.part0"
   ],
-  "patchSizeBytes": 779132,
-  "sha256": "1c8a1503dc0647ba2bb19d3827fffbe6c9fafdd61afb2a3fd09013aa79e12218",
-  "sizeBytes": 293590046,
-  "notes": "专用HOME隔离zcode残留+139隔离旧数据目录重建+tombstone诊断",
+  "patchSizeBytes": 294280,
+  "sha256": "55c5a4cd8e09128b88eb723fe49b3f29dc39ad89609f9026e69525723bfd5547",
+  "sizeBytes": 293580050,
+  "notes": "v23: 启动直接清 minimax-data 旧数据干净重建(BYOK App侧保留不丢key);文案带清除结果",
   "patches": [
     {
-      "fromVersionCode": 2026121521,
-      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121521-to-vc2026121522.vcdiff.b64.part0",
+      "fromVersionCode": 2026121522,
+      "patchUrl": "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121522-to-vc2026121523.vcdiff.b64.part0",
       "patchParts": [
-        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121521-to-vc2026121522.vcdiff.b64.part0"
+        "https://cdn.jsdelivr.net/gh/yyds9988/mcode-patches@main/ZCode-vc2026121522-to-vc2026121523.vcdiff.b64.part0"
       ],
-      "patchSizeBytes": 779132,
-      "sha256": "1c8a1503dc0647ba2bb19d3827fffbe6c9fafdd61afb2a3fd09013aa79e12218"
+      "patchSizeBytes": 294280,
+      "sha256": "55c5a4cd8e09128b88eb723fe49b3f29dc39ad89609f9026e69525723bfd5547"
     }
   ]
 }
