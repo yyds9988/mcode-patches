@@ -1,25 +1,23 @@
 {
-  "versionCode": 2026121528,
-  "versionName": "1.7.27-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
+  "versionCode": 2026121529,
+  "versionName": "1.7.28-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part1"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0"
   ],
-  "patchSizeBytes": 1800876,
-  "sha256": "5db6df2c6c7739e815c1b3f6db82170fc5786945baadb94c57e66b7ecaa7ba54",
-  "sizeBytes": 293602402,
-  "notes": "v28 official-sync fake-ok + full native instrumentation",
+  "patchSizeBytes": 593536,
+  "sha256": "6aaf541b875b5c8eec1f562721987aef8a670de6ddf67b2111128e5a4f7a8956",
+  "sizeBytes": 293613558,
+  "notes": "v29 config statSync cache + trace volume cut + 64MB node stack",
   "patches": [
     {
-      "fromVersionCode": 2026121527,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
+      "fromVersionCode": 2026121528,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part1"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0"
       ],
-      "patchSizeBytes": 1800876,
-      "sha256": "5db6df2c6c7739e815c1b3f6db82170fc5786945baadb94c57e66b7ecaa7ba54"
+      "patchSizeBytes": 593536,
+      "sha256": "6aaf541b875b5c8eec1f562721987aef8a670de6ddf67b2111128e5a4f7a8956"
     }
   ]
 }
