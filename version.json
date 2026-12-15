@@ -1,23 +1,25 @@
 {
-  "versionCode": 2026121527,
-  "versionName": "1.7.26-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121526-to-vc2026121527.vcdiff.b64.part0",
+  "versionCode": 2026121528,
+  "versionName": "1.7.27-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121526-to-vc2026121527.vcdiff.b64.part0"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part1"
   ],
-  "patchSizeBytes": 433404,
-  "sha256": "b1dc30c4bea264951b694585821c26989641dd7ae34d02bc191983d48243e625",
-  "sizeBytes": 293601526,
-  "notes": "v27: 管道改服务建+Binder transact取回,启动Intent不再带PFD(真机Not allowed to write file descriptors here);含v26多源清单+v25服务拉起修复",
+  "patchSizeBytes": 1800876,
+  "sha256": "5db6df2c6c7739e815c1b3f6db82170fc5786945baadb94c57e66b7ecaa7ba54",
+  "sizeBytes": 293602402,
+  "notes": "v28 official-sync fake-ok + full native instrumentation",
   "patches": [
     {
-      "fromVersionCode": 2026121526,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121526-to-vc2026121527.vcdiff.b64.part0",
+      "fromVersionCode": 2026121527,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121526-to-vc2026121527.vcdiff.b64.part0"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part0",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121527-to-vc2026121528.vcdiff.b64.part1"
       ],
-      "patchSizeBytes": 433404,
-      "sha256": "b1dc30c4bea264951b694585821c26989641dd7ae34d02bc191983d48243e625"
+      "patchSizeBytes": 1800876,
+      "sha256": "5db6df2c6c7739e815c1b3f6db82170fc5786945baadb94c57e66b7ecaa7ba54"
     }
   ]
 }
