@@ -1,25 +1,23 @@
 {
-  "versionCode": 2026121542,
-  "versionName": "1.7.41-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
+  "versionCode": 2026121543,
+  "versionName": "1.7.42-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121542-to-vc2026121543.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121542-to-vc2026121543.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 2748564,
-  "sha256": "8182836f16b6c08ce685f377361929a742d1bb22fbbd48bd4eb8fa499ab1e692",
-  "sizeBytes": 293021418,
-  "notes": "当前会话进历史可返回",
+  "patchSizeBytes": 682052,
+  "sha256": "41a1cfeda6a45279f1bc91d4f9f4b05a6d599610a6a8e0169d5e7de65e3949f6",
+  "sizeBytes": 293025514,
+  "notes": "思考强度可调+首条消息模型展示不掉",
   "patches": [
     {
-      "fromVersionCode": 2026121541,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
+      "fromVersionCode": 2026121542,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121542-to-vc2026121543.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121542-to-vc2026121543.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 2748564,
-      "sha256": "8182836f16b6c08ce685f377361929a742d1bb22fbbd48bd4eb8fa499ab1e692"
+      "patchSizeBytes": 682052,
+      "sha256": "41a1cfeda6a45279f1bc91d4f9f4b05a6d599610a6a8e0169d5e7de65e3949f6"
     }
   ]
 }
