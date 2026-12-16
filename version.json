@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121534,
-  "versionName": "1.7.33-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00",
+  "versionCode": 2026121535,
+  "versionName": "1.7.34-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 800104,
-  "sha256": "38a66eaae54d47fecc943844d496680fbfae7fa90ef14de86068618bfc8cc6dc",
-  "sizeBytes": 292898380,
-  "notes": "v34 crash symbolize lib+offset + crypto randomUUID/createHash pure-JS + stack-size 2048",
+  "patchSizeBytes": 670412,
+  "sha256": "fb5b6c844fa2f10f8dec66e0d6653acde318f1a957d2966ca8e7f12cb82c1490",
+  "sizeBytes": 292890188,
+  "notes": "v35 in-process full JIT (drop jitless/single-threaded/stack-size, heap 1024, 16MB stack) + mod-trace slimmed, official stub kept",
   "patches": [
     {
-      "fromVersionCode": 2026121533,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00",
+      "fromVersionCode": 2026121534,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 800104,
-      "sha256": "38a66eaae54d47fecc943844d496680fbfae7fa90ef14de86068618bfc8cc6dc"
+      "patchSizeBytes": 670412,
+      "sha256": "fb5b6c844fa2f10f8dec66e0d6653acde318f1a957d2966ca8e7f12cb82c1490"
     }
   ]
 }
