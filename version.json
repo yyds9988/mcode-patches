@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121533,
-  "versionName": "1.7.32-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00",
+  "versionCode": 2026121534,
+  "versionName": "1.7.33-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 1138664,
-  "sha256": "9696792cdc7363ed7e94317341234b88e804d7f4b4e06b1afba1650cfc2127ba",
-  "sizeBytes": 292890188,
-  "notes": "v33 native crash trace + crypto.randomBytes pure-JS shim + beta ptc/ptcStore/ptcScripts off + single-threaded + UV pool 1",
+  "patchSizeBytes": 800104,
+  "sha256": "38a66eaae54d47fecc943844d496680fbfae7fa90ef14de86068618bfc8cc6dc",
+  "sizeBytes": 292898380,
+  "notes": "v34 crash symbolize lib+offset + crypto randomUUID/createHash pure-JS + stack-size 2048",
   "patches": [
     {
-      "fromVersionCode": 2026121532,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00",
+      "fromVersionCode": 2026121533,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121533-to-vc2026121534.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 1138664,
-      "sha256": "9696792cdc7363ed7e94317341234b88e804d7f4b4e06b1afba1650cfc2127ba"
+      "patchSizeBytes": 800104,
+      "sha256": "38a66eaae54d47fecc943844d496680fbfae7fa90ef14de86068618bfc8cc6dc"
     }
   ]
 }
