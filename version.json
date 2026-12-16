@@ -1,23 +1,25 @@
 {
-  "versionCode": 2026121535,
-  "versionName": "1.7.34-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00",
+  "versionCode": 2026121536,
+  "versionName": "1.7.35-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121535-to-vc2026121536.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121535-to-vc2026121536.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121535-to-vc2026121536.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 670412,
-  "sha256": "fb5b6c844fa2f10f8dec66e0d6653acde318f1a957d2966ca8e7f12cb82c1490",
-  "sizeBytes": 292890188,
-  "notes": "v35 in-process full JIT (drop jitless/single-threaded/stack-size, heap 1024, 16MB stack) + mod-trace slimmed, official stub kept",
+  "patchSizeBytes": 2410928,
+  "sha256": "b4610cabe696649a64b6200999d22289ddcbdeb27449de07d9bb911e22f1d6fc",
+  "sizeBytes": 292927052,
+  "notes": "错误可复制+日志系统：设置MiniMax查看/复制/导出/清空日志",
   "patches": [
     {
-      "fromVersionCode": 2026121534,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00",
+      "fromVersionCode": 2026121535,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121535-to-vc2026121536.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121534-to-vc2026121535.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121535-to-vc2026121536.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121535-to-vc2026121536.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 670412,
-      "sha256": "fb5b6c844fa2f10f8dec66e0d6653acde318f1a957d2966ca8e7f12cb82c1490"
+      "patchSizeBytes": 2410928,
+      "sha256": "b4610cabe696649a64b6200999d22289ddcbdeb27449de07d9bb911e22f1d6fc"
     }
   ]
 }
