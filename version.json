@@ -1,29 +1,23 @@
 {
-  "versionCode": 2026121540,
-  "versionName": "1.7.39-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
+  "versionCode": 2026121541,
+  "versionName": "1.7.40-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part01",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part02",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part03"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 4879952,
-  "sha256": "d300032624474f917a17de74e4c1509d0312aa1ad424c4566a96a18d5cc5c7e1",
+  "patchSizeBytes": 463532,
+  "sha256": "40b30a4bdeda4d2dcb43364f461bc8a5a79b9aed30e3a5334f57138cb8631103",
   "sizeBytes": 293017322,
-  "notes": "v40: subagent delegation prompt, ask_user questionnaire surfacing (no more stuck thinking), task history workspace project fix, builtin agents worker/explore/verifier",
+  "notes": "项目列表默认工作区修复",
   "patches": [
     {
-      "fromVersionCode": 2026121539,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
+      "fromVersionCode": 2026121540,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part03"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 4879952,
-      "sha256": "d300032624474f917a17de74e4c1509d0312aa1ad424c4566a96a18d5cc5c7e1"
+      "patchSizeBytes": 463532,
+      "sha256": "40b30a4bdeda4d2dcb43364f461bc8a5a79b9aed30e3a5334f57138cb8631103"
     }
   ]
 }
