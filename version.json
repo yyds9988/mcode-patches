@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121529,
-  "versionName": "1.7.28-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0",
+  "versionCode": 2026121531,
+  "versionName": "1.7.30-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 593536,
-  "sha256": "6aaf541b875b5c8eec1f562721987aef8a670de6ddf67b2111128e5a4f7a8956",
-  "sizeBytes": 293613558,
-  "notes": "v29 config statSync cache + trace volume cut + 64MB node stack",
+  "patchSizeBytes": 515800,
+  "sha256": "d74743911bcbe93243f568117b26c26a1f5942c34aee8b3a06f5be798f7065ce",
+  "sizeBytes": 292877899,
+  "notes": "v31 抓原生崩溃栈",
   "patches": [
     {
-      "fromVersionCode": 2026121528,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0",
+      "fromVersionCode": 2026121530,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121528-to-vc2026121529.vcdiff.b64.part0"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 593536,
-      "sha256": "6aaf541b875b5c8eec1f562721987aef8a670de6ddf67b2111128e5a4f7a8956"
+      "patchSizeBytes": 515800,
+      "sha256": "d74743911bcbe93243f568117b26c26a1f5942c34aee8b3a06f5be798f7065ce"
     }
   ]
 }
