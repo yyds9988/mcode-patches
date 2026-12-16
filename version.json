@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121537,
-  "versionName": "1.7.36-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121536-to-vc2026121537.vcdiff.b64.part00",
+  "versionCode": 2026121538,
+  "versionName": "1.7.37-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121536-to-vc2026121537.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 644136,
-  "sha256": "37237dd6c90c62f327f20f642f5ce15b668c481d4e43836990a207c0c929ed67",
-  "sizeBytes": 292927052,
-  "notes": "v37: Intl.Segmenter JS shim, fix small-icu libnode SIGSEGV in session/new",
+  "patchSizeBytes": 579504,
+  "sha256": "eb411b89411816d24e3a883636e6769de857a8f27ce7c9540bdee76ec11a8127",
+  "sizeBytes": 292931148,
+  "notes": "v38: process.execPath -> libdshnode.so launcher, fix bash parent-death guardian spawn on Android",
   "patches": [
     {
-      "fromVersionCode": 2026121536,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121536-to-vc2026121537.vcdiff.b64.part00",
+      "fromVersionCode": 2026121537,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121536-to-vc2026121537.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 644136,
-      "sha256": "37237dd6c90c62f327f20f642f5ce15b668c481d4e43836990a207c0c929ed67"
+      "patchSizeBytes": 579504,
+      "sha256": "eb411b89411816d24e3a883636e6769de857a8f27ce7c9540bdee76ec11a8127"
     }
   ]
 }
