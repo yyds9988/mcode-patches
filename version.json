@@ -1,23 +1,29 @@
 {
-  "versionCode": 2026121539,
-  "versionName": "1.7.38-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00",
+  "versionCode": 2026121540,
+  "versionName": "1.7.39-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part01",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part02",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part03"
   ],
-  "patchSizeBytes": 670380,
-  "sha256": "b2020ffe0fc5d28a6ac475dff72fbc93e4299ab5f125795ac06858fe35657cd6",
-  "sizeBytes": 293009130,
-  "notes": "v39: new task navigation + history restore/resume/replay, WebView browser MCP, ffmpeg media plugin + local plugin market",
+  "patchSizeBytes": 4879952,
+  "sha256": "d300032624474f917a17de74e4c1509d0312aa1ad424c4566a96a18d5cc5c7e1",
+  "sizeBytes": 293017322,
+  "notes": "v40: subagent delegation prompt, ask_user questionnaire surfacing (no more stuck thinking), task history workspace project fix, builtin agents worker/explore/verifier",
   "patches": [
     {
-      "fromVersionCode": 2026121538,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00",
+      "fromVersionCode": 2026121539,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121539-to-vc2026121540.vcdiff.b64.part03"
       ],
-      "patchSizeBytes": 670380,
-      "sha256": "b2020ffe0fc5d28a6ac475dff72fbc93e4299ab5f125795ac06858fe35657cd6"
+      "patchSizeBytes": 4879952,
+      "sha256": "d300032624474f917a17de74e4c1509d0312aa1ad424c4566a96a18d5cc5c7e1"
     }
   ]
 }
