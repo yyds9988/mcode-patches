@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121532,
-  "versionName": "1.7.31-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00",
+  "versionCode": 2026121533,
+  "versionName": "1.7.32-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 584856,
-  "sha256": "f842f447fdee940a367ed2c97fbfebe52cc23b2e58cb0ce7d75e046270f748ab",
-  "sizeBytes": 292881995,
-  "notes": "v32 PTC off bypass sandbox temp manager; tombstone explicit",
+  "patchSizeBytes": 1138664,
+  "sha256": "9696792cdc7363ed7e94317341234b88e804d7f4b4e06b1afba1650cfc2127ba",
+  "sizeBytes": 292890188,
+  "notes": "v33 native crash trace + crypto.randomBytes pure-JS shim + beta ptc/ptcStore/ptcScripts off + single-threaded + UV pool 1",
   "patches": [
     {
-      "fromVersionCode": 2026121531,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00",
+      "fromVersionCode": 2026121532,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121532-to-vc2026121533.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 584856,
-      "sha256": "f842f447fdee940a367ed2c97fbfebe52cc23b2e58cb0ce7d75e046270f748ab"
+      "patchSizeBytes": 1138664,
+      "sha256": "9696792cdc7363ed7e94317341234b88e804d7f4b4e06b1afba1650cfc2127ba"
     }
   ]
 }
