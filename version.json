@@ -1,23 +1,25 @@
 {
-  "versionCode": 2026121541,
-  "versionName": "1.7.40-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00",
+  "versionCode": 2026121542,
+  "versionName": "1.7.41-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 463532,
-  "sha256": "40b30a4bdeda4d2dcb43364f461bc8a5a79b9aed30e3a5334f57138cb8631103",
-  "sizeBytes": 293017322,
-  "notes": "项目列表默认工作区修复",
+  "patchSizeBytes": 2748564,
+  "sha256": "8182836f16b6c08ce685f377361929a742d1bb22fbbd48bd4eb8fa499ab1e692",
+  "sizeBytes": 293021418,
+  "notes": "当前会话进历史可返回",
   "patches": [
     {
-      "fromVersionCode": 2026121540,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00",
+      "fromVersionCode": 2026121541,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121540-to-vc2026121541.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121541-to-vc2026121542.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 463532,
-      "sha256": "40b30a4bdeda4d2dcb43364f461bc8a5a79b9aed30e3a5334f57138cb8631103"
+      "patchSizeBytes": 2748564,
+      "sha256": "8182836f16b6c08ce685f377361929a742d1bb22fbbd48bd4eb8fa499ab1e692"
     }
   ]
 }
