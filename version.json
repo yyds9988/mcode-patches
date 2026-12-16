@@ -1,25 +1,25 @@
 {
-  "versionCode": 2026121545,
-  "versionName": "1.7.44-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121544-to-vc2026121545r2.vcdiff.b64.part00",
+  "versionCode": 2026121546,
+  "versionName": "1.7.45-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121544-to-vc2026121545r2.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121544-to-vc2026121545r2.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 1667568,
-  "sha256": "982155afe2f36d98664389c8c7c96b5d8c4f6748c2e4a3cc52e2989248ddc03a",
-  "sizeBytes": 293029610,
-  "notes": "修开思考不输出真因：Chat请求developer角色改system（星辰400拒收）+日志入口置顶可搜+日志降噪",
+  "patchSizeBytes": 1761516,
+  "sha256": "29d7e59ba302f2629690724faa871996dbb159c55702954eb72272a04499f476",
+  "sizeBytes": 293041898,
+  "notes": "v46：@FFmpeg/@浏览器提及改写走 zcode_media/browser MCP 工具组+@菜单带本地市场插件；关思考正文过滤 think 标签；插件详情组件清单不再卡加载；更新失败重试先重拉清单",
   "patches": [
     {
-      "fromVersionCode": 2026121544,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121544-to-vc2026121545r2.vcdiff.b64.part00",
+      "fromVersionCode": 2026121545,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121544-to-vc2026121545r2.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121544-to-vc2026121545r2.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1667568,
-      "sha256": "982155afe2f36d98664389c8c7c96b5d8c4f6748c2e4a3cc52e2989248ddc03a"
+      "patchSizeBytes": 1761516,
+      "sha256": "29d7e59ba302f2629690724faa871996dbb159c55702954eb72272a04499f476"
     }
   ]
 }
