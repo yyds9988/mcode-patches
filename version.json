@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121538,
-  "versionName": "1.7.37-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00",
+  "versionCode": 2026121539,
+  "versionName": "1.7.38-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 579504,
-  "sha256": "eb411b89411816d24e3a883636e6769de857a8f27ce7c9540bdee76ec11a8127",
-  "sizeBytes": 292931148,
-  "notes": "v38: process.execPath -> libdshnode.so launcher, fix bash parent-death guardian spawn on Android",
+  "patchSizeBytes": 670380,
+  "sha256": "b2020ffe0fc5d28a6ac475dff72fbc93e4299ab5f125795ac06858fe35657cd6",
+  "sizeBytes": 293009130,
+  "notes": "v39: new task navigation + history restore/resume/replay, WebView browser MCP, ffmpeg media plugin + local plugin market",
   "patches": [
     {
-      "fromVersionCode": 2026121537,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00",
+      "fromVersionCode": 2026121538,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121537-to-vc2026121538.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121538-to-vc2026121539.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 579504,
-      "sha256": "eb411b89411816d24e3a883636e6769de857a8f27ce7c9540bdee76ec11a8127"
+      "patchSizeBytes": 670380,
+      "sha256": "b2020ffe0fc5d28a6ac475dff72fbc93e4299ab5f125795ac06858fe35657cd6"
     }
   ]
 }
