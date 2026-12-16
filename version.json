@@ -1,23 +1,23 @@
 {
-  "versionCode": 2026121531,
-  "versionName": "1.7.30-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00",
+  "versionCode": 2026121532,
+  "versionName": "1.7.31-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 515800,
-  "sha256": "d74743911bcbe93243f568117b26c26a1f5942c34aee8b3a06f5be798f7065ce",
-  "sizeBytes": 292877899,
-  "notes": "v31 抓原生崩溃栈",
+  "patchSizeBytes": 584856,
+  "sha256": "f842f447fdee940a367ed2c97fbfebe52cc23b2e58cb0ce7d75e046270f748ab",
+  "sizeBytes": 292881995,
+  "notes": "v32 PTC off bypass sandbox temp manager; tombstone explicit",
   "patches": [
     {
-      "fromVersionCode": 2026121530,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00",
+      "fromVersionCode": 2026121531,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121530-to-vc2026121531.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121531-to-vc2026121532.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 515800,
-      "sha256": "d74743911bcbe93243f568117b26c26a1f5942c34aee8b3a06f5be798f7065ce"
+      "patchSizeBytes": 584856,
+      "sha256": "f842f447fdee940a367ed2c97fbfebe52cc23b2e58cb0ce7d75e046270f748ab"
     }
   ]
 }
