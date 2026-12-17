@@ -1,30 +1,30 @@
 {
-  "versionCode": 2026121553,
-  "versionName": "1.7.52-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121552-to-vc2026121553.vcdiff.b64.part00",
+  "versionCode": 2026121554,
+  "versionName": "1.7.53-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121553-to-vc2026121554.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121552-to-vc2026121553.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121553-to-vc2026121554.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 587512,
-  "sha256": "fcf05cf3e74341ab347edfd021f8d7918d1dd83f869507ab4f99b97ec73878d7",
+  "patchSizeBytes": 456580,
+  "sha256": "b07b72ca8cd13e708e203f003330457a1ed3252ba0d3637252c28154ff41b3c3",
   "sizeBytes": 293365779,
-  "notes": "v53：头像下方横向虚线改成实黑线",
+  "notes": "v54：黑线去阴影，变粗卡通质感线条，非完美直线",
   "patches": [
     {
-      "fromVersionCode": 2026121552,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121552-to-vc2026121553.vcdiff.b64.part00",
+      "fromVersionCode": 2026121553,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121553-to-vc2026121554.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121552-to-vc2026121553.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121553-to-vc2026121554.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 587512
+      "patchSizeBytes": 456580
     },
     {
-      "fromVersionCode": 2026121551,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121551-to-vc2026121553.vcdiff.b64.part00",
+      "fromVersionCode": 2026121552,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121552-to-vc2026121554.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121551-to-vc2026121553.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121552-to-vc2026121554.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 875068
+      "patchSizeBytes": 582780
     }
   ]
 }
