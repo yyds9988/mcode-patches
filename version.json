@@ -10,7 +10,7 @@
   "patchSizeBytes": 2993072,
   "sha256": "8e3a317c1538ee2d207290843a6d8774712eaf211d6771ae6e2f54eb84a5f285",
   "sizeBytes": 290242340,
-  "notes": "v61：头像模式可选 Live2D/默认视频/自定义视频；Live2D 呼吸眨眼摆动，朗读对口型（补丁重新对接：v59 链换新分片名，新增 v58 链）",
+  "notes": "v61：头像模式可选 Live2D/默认视频/自定义视频；Live2D 呼吸眨眼摆动，朗读对口型（补丁对接修复：v59 包内 BuildConfig 版本号滞后一版，558 条目改指 v59->v61 补丁）",
   "patches": [
     {
       "fromVersionCode": 2026121560,
@@ -34,13 +34,13 @@
     },
     {
       "fromVersionCode": 2026121558,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121561.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121561-r2.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121561.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121561.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121561.vcdiff.b64.part02"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121561-r2.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121561-r2.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121561-r2.vcdiff.b64.part02"
       ],
-      "patchSizeBytes": 2986852
+      "patchSizeBytes": 2984760
     }
   ]
 }
