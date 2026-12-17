@@ -1,25 +1,35 @@
 {
-  "versionCode": 2026121546,
-  "versionName": "1.7.45-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
+  "versionCode": 2026121547,
+  "versionName": "1.7.46-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part01",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part02",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part03",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part04",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part05",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part06"
   ],
-  "patchSizeBytes": 1761516,
-  "sha256": "29d7e59ba302f2629690724faa871996dbb159c55702954eb72272a04499f476",
-  "sizeBytes": 293041898,
-  "notes": "v46：@FFmpeg/@浏览器提及改写走 zcode_media/browser MCP 工具组+@菜单带本地市场插件；关思考正文过滤 think 标签；插件详情组件清单不再卡加载；更新失败重试先重拉清单",
+  "patchSizeBytes": 5413184,
+  "sha256": "929666c08878923dec9b8038a778b2d1ff0cec51e36cef34615484842e58ea0e",
+  "sizeBytes": 291850058,
+  "notes": "v47：Claude Code 插件格式兼容（市场源添加/下载安装，MCP 工具注册工具表，skills/commands/agents 同步）；FFmpeg 剪辑改可下载完整插件卡片；浏览器工具直接注册工具表不走 MCP",
   "patches": [
     {
-      "fromVersionCode": 2026121545,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
+      "fromVersionCode": 2026121546,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121545-to-vc2026121546.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part03",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part04",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part05",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121546-to-vc2026121547.vcdiff.b64.part06"
       ],
-      "patchSizeBytes": 1761516,
-      "sha256": "29d7e59ba302f2629690724faa871996dbb159c55702954eb72272a04499f476"
+      "patchSizeBytes": 5413184,
+      "sha256": "929666c08878923dec9b8038a778b2d1ff0cec51e36cef34615484842e58ea0e"
     }
   ]
 }
