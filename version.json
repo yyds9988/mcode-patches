@@ -1,38 +1,32 @@
 {
-  "versionCode": 2026121551,
-  "versionName": "1.7.50-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121551.vcdiff.b64.part00",
+  "versionCode": 2026121552,
+  "versionName": "1.7.51-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121551-to-vc2026121552.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121551.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121551.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121551-to-vc2026121552.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 2913140,
-  "sha256": "370317a8db0c288f2c29bc2dd84ca08e2810f539edf7e30a573d13de62cebd98",
-  "sizeBytes": 293252617,
-  "notes": "v51：顶部布局改版（左上工作流/左下插件市场/右上项目列表/右下设置，中间大圆头像框为个人中心，doro待机/回复中动画，布局紧凑）；新建任务统一收进项目列表",
+  "patchSizeBytes": 853660,
+  "sha256": "2d94ff561ffebae6efd442aa2ac1346b80e8f12777333d5d4cbe6cb5fa0ebe1a",
+  "sizeBytes": 293365779,
+  "notes": "v52：头像下方虚线下移约2毫米+线下阴影立体感；个人中心去掉自填接口条；自定义状态视频（导入本地视频循环播放，待机/回复中各一个，可恢复内置）；聊天输入框高度降低约3毫米；待机/回复中动画一直循环，切回应用自动恢复播放",
   "patches": [
     {
-      "fromVersionCode": 2026121550,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121551.vcdiff.b64.part00",
+      "fromVersionCode": 2026121551,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121551-to-vc2026121552.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121551.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121551.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121551-to-vc2026121552.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 2913140
+      "patchSizeBytes": 853660
     },
     {
-      "fromVersionCode": 2026121548,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part00",
+      "fromVersionCode": 2026121550,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121552.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part03",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part04",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part05",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121548-to-vc2026121551.vcdiff.b64.part06"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121552.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121552.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121550-to-vc2026121552.vcdiff.b64.part02"
       ],
-      "patchSizeBytes": 9654468
+      "patchSizeBytes": 3070808
     }
   ]
 }
