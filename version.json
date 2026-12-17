@@ -1,31 +1,33 @@
 {
-  "versionCode": 2026121559,
-  "versionName": "1.7.58-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121559.vcdiff.b64.part00",
+  "versionCode": 2026121560,
+  "versionName": "1.7.59-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121560.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121559.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121560.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121560.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 1109152,
-  "sha256": "bf484941457f8140ae38c8ac4bd93030724a3a717cbe1aa1ab8d90581e4d9271",
-  "sizeBytes": 290217824,
-  "notes": "v59：聊天界面喇叭按钮放大（36dp框/20dp图标），浅色系浅灰蓝喇叭，播放扩散/静止动画保留",
+  "patchSizeBytes": 2342292,
+  "sha256": "b9ea0e7f5c79ccdd3b931724456e2398ec7d26141d9a398eb623c9c254ece47e",
+  "sizeBytes": 290221920,
+  "notes": "v60：喇叭颜色与复制按钮一致，以复制按钮颜色为标准，播放靠扩散动画区分",
   "patches": [
     {
-      "fromVersionCode": 2026121558,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121559.vcdiff.b64.part00",
+      "fromVersionCode": 2026121559,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121560.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121559.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121560.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121559-to-vc2026121560.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1109152
+      "patchSizeBytes": 2342292
     },
     {
-      "fromVersionCode": 2026121557,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121557-to-vc2026121559.vcdiff.b64.part00",
+      "fromVersionCode": 2026121558,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121560.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121557-to-vc2026121559.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121557-to-vc2026121559.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121560.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121558-to-vc2026121560.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 2337532
+      "patchSizeBytes": 2345504
     }
   ]
 }
