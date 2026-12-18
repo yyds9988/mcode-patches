@@ -1,33 +1,54 @@
 {
-  "versionCode": 2026121566,
-  "versionName": "1.7.65-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121566.vcdiff.b64.part00",
+  "versionCode": 2026121567,
+  "versionName": "1.7.66-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121566.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part01",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part02",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part03",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part04",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part05",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part06",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part07",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part08"
   ],
-  "patchSizeBytes": 939380,
-  "sha256": "b9202784a1ca763d519962ab0abd8d1fe13e3adc98f7bd38b8d1e07de80a01cc",
-  "sizeBytes": 296770813,
-  "notes": "v66：修 Live2D 头像白屏（二进制资产不再带 utf-8 编码、去 overview 宽视口、硬件层、首帧像素自检空白退回旧图，原因记日志）；自定义状态视频导入常驻保存",
+  "patchSizeBytes": 11123316,
+  "sha256": "4268116729b49c0b00ddb93b7f068e6ed701a402c4ba9624d2df31067470f71d",
+  "sizeBytes": 297446365,
+  "notes": "v67：修导入待机视频跑回上一版（每次导入新文件名+prefs记名与模式同commit、播放报错退回内置后自动重试不粘住、个人中心模式状态同步，导入/播放全记日志）；Live2D白屏换稳路径（贴图调色板PNG换RGBA并缩1024、去WebView硬件层、关抗锯齿/保留缓冲、分辨率1，首帧自检日志保留）",
   "patches": [
     {
-      "fromVersionCode": 2026121565,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121566.vcdiff.b64.part00",
+      "fromVersionCode": 2026121566,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121566.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part03",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part04",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part05",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part06",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part07",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121566-to-vc2026121567.vcdiff.b64.part08"
       ],
-      "patchSizeBytes": 939380
+      "patchSizeBytes": 11123316
     },
     {
-      "fromVersionCode": 2026121564,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121564-to-vc2026121566.vcdiff.b64.part00",
+      "fromVersionCode": 2026121565,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121564-to-vc2026121566.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121564-to-vc2026121566.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121564-to-vc2026121566.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121564-to-vc2026121566.vcdiff.b64.part03"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part03",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part04",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part05",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part06",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part07",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121565-to-vc2026121567.vcdiff.b64.part08"
       ],
-      "patchSizeBytes": 3069244
+      "patchSizeBytes": 11240952
     }
   ]
 }
