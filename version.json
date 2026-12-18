@@ -1,49 +1,61 @@
 {
-  "versionCode": 2026121571,
-  "versionName": "1.7.70-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part00",
+  "versionCode": 2026121572,
+  "versionName": "1.7.71-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part01",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part02",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part03",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part04",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part05"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part01",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part02",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part03",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part04",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part05",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part06",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part07",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part08",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part09",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part10"
   ],
-  "patchSizeBytes": 3303476,
-  "sha256": "7bfcb00f7fea31fc8f4e5c7a54fc88a5eebacff06a197908906b01e62a72a8c0",
-  "sizeBytes": 295417786,
-  "notes": "v71：本地模型加卸载选项（释放内存、文件和选中保留、下次发消息自动重载）；推理参数折叠区（上下文/线程/温度/循环惩罚/惩罚范围/Top-P/Top-K/Min-P/最大输出，参照Tarkh，全部真生效并持久化）；修本地回复不流式——引擎预载不再攒完整段，正文逐token直通聊天界面，没开思考不再长时间挂正在思考后整段吐出",
+  "patchSizeBytes": 6334932,
+  "sha256": "d8dd869540be20be07a4fa43cb1990343707a5f47b2658cf42bd2197fd672752",
+  "sizeBytes": 295442362,
+  "notes": "v72：本地模型最大输出加大到最高15万；正文开始输出后不再挂正在思考；新增聊天专用模式开关（在聊天选模型弹窗里，开后不加载编码代理系统提示词和工具、纯聊天，自定义人设照常读取，HTML代码块点小眼睛预览网页）；强制模型不复述系统提示词和人设提示词（注入禁令+输出过滤双保险）",
   "patches": [
     {
-      "fromVersionCode": 2026121570,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part00",
+      "fromVersionCode": 2026121571,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part03",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part04",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121571.vcdiff.b64.part05"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part03",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part04",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part05",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part06",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part07",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part08",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part09",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121571-to-vc2026121572.vcdiff.b64.part10"
       ],
-      "patchSizeBytes": 3303476
+      "patchSizeBytes": 6334932
     },
     {
-      "fromVersionCode": 2026121569,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part00",
+      "fromVersionCode": 2026121570,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part03",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part04",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part05",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part06",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part07",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part08",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121569-to-vc2026121571.vcdiff.b64.part09"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part03",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part04",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part05",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part06",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part07",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part08",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part09",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part10",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121570-to-vc2026121572.vcdiff.b64.part11"
       ],
-      "patchSizeBytes": 5748908
+      "patchSizeBytes": 7178272
     }
   ]
 }
