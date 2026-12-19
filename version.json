@@ -1,36 +1,34 @@
 {
-  "versionCode": 2026121576,
-  "versionName": "1.7.75-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121576.vcdiff.b64.part00",
+  "versionCode": 2026121577,
+  "versionName": "1.7.76-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121576-to-vc2026121577.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121576.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121576-to-vc2026121577.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121576-to-vc2026121577.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 550792,
-  "sha256": "4cf7e6af5a70b96fc70bd5afaeee06fb19491ff22fac9a65d95cc3cc32400020",
-  "sizeBytes": 295503802,
-  "notes": "v76：Edge朗读改wav格式（riff-24khz-16bit-mono-pcm，被拒兜底mp3），AudioTrack连续写PCM句间零空隙，3路并行预取按序播放，首句短保首音后续攒30字加长；MiMo wav同走AudioTrack无缝。修一句一顿。",
+  "patchSizeBytes": 848432,
+  "sha256": "3561516da5459f45b8db6e314493fceeea38dbdb0a5bb4c3061089ec0497e3ce",
+  "sizeBytes": 295520186,
+  "notes": "v77：流式正文统一渐进式渲染（显示长度按帧匀速推进+尾部渐隐，新字先淡后实），不再段首渐进、段内逐字蹦；思考展开文本同用尾部渐隐。本地/在线、聊天/编码模式一致。",
   "patches": [
     {
-      "fromVersionCode": 2026121575,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121576.vcdiff.b64.part00",
+      "fromVersionCode": 2026121576,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121576-to-vc2026121577.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121576.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121576-to-vc2026121577.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121576-to-vc2026121577.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 550792
+      "patchSizeBytes": 848432
     },
     {
-      "fromVersionCode": 2026121574,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part00",
+      "fromVersionCode": 2026121575,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121577.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part03",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part04",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part05",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121574-to-vc2026121576.vcdiff.b64.part06"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121577.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121577.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121575-to-vc2026121577.vcdiff.b64.part02"
       ],
-      "patchSizeBytes": 4125556
+      "patchSizeBytes": 1308488
     }
   ]
 }
