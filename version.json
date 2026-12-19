@@ -1,34 +1,36 @@
 {
-  "versionCode": 2026121579,
-  "versionName": "1.7.78-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121579.vcdiff.b64.part00",
+  "versionCode": 2026121580,
+  "versionName": "1.7.79-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121579.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121579.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part01",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part02"
   ],
-  "patchSizeBytes": 730204,
-  "sha256": "dbc8d9e46fcc8ddb7868cf18810d0fa0c990aedc66ac11f2d8b7708cbe85ba3b",
-  "sizeBytes": 295552954,
-  "notes": "v79：接好 MobileLLM-R2（muse-spark）对话格式——按 GGUF 架构名识别、官方模板拼 prompt、思考与正文分流、工具调用转 mcode 格式（dense 引擎补丁未含，等模型审核）；修 8 项过期单测。这一版先验不回归：正常聊天、本地老模型、朗读照旧。",
+  "patchSizeBytes": 1435332,
+  "sha256": "a3592631836b70ed8375dd448f7c292365163fcfb1c95bee059293c35dbf3b5f",
+  "sizeBytes": 295589818,
+  "notes": "v80：任务列表加批量删除——列表头点「批量删除」进多选，勾选、全选/反选、删除所选，删前确认；当前打开和运行中的任务选不了。",
   "patches": [
     {
-      "fromVersionCode": 2026121578,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121579.vcdiff.b64.part00",
+      "fromVersionCode": 2026121579,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121579.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121579.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part02"
       ],
-      "patchSizeBytes": 730204
+      "patchSizeBytes": 1435332
     },
     {
-      "fromVersionCode": 2026121577,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121577-to-vc2026121579.vcdiff.b64.part00",
+      "fromVersionCode": 2026121578,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121577-to-vc2026121579.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121577-to-vc2026121579.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121577-to-vc2026121579.vcdiff.b64.part02"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part02"
       ],
-      "patchSizeBytes": 1278480
+      "patchSizeBytes": 1443300
     }
   ]
 }
