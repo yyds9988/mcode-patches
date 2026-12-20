@@ -2,9 +2,9 @@
   "packages": [
     {
       "name": "mcode",
-      "version": "builtin",
-      "url": "",
-      "sha256": ""
+      "version": "0.8.9",
+      "url": "https://muse.ai/files/1395922860269129/1039073221920258/kpkccfxzcxwlx1ngl99jwy1g/mcode-0.8.9.zip",
+      "sha256": "4140de55733c87e6bccfc41164f0d2635a1ed6ffdc2c5ecb724ccff9cae7f670"
     },
     {
       "name": "llama",
