@@ -1,42 +1,40 @@
 {
-  "versionCode": 2026121589,
-  "versionName": "1.7.88-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
+  "versionCode": 2026121590,
+  "versionName": "1.7.89-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 2167264,
-  "sha256": "167587d1af836898581ddd1d210f34471a81df7d967c1feec8bd7639f85480a3",
+  "patchSizeBytes": 630728,
+  "sha256": "5ce99806f1aabe2384fa8050031e25079d8d9ab2dbd4eea566879884877c7801",
   "sizeBytes": 295839674,
-  "notes": "v89：修画布一秒假画完——请求失败/模型没返回指令时界面显示具体原因（接口/模型/回复头），不再覆盖成画完了；流式无指令自动非流式重试，截断 JSON 捞已生成指令，思考通道指令也认。",
+  "notes": "v90：修画布/聊天直连 Agnes 被 Cloudflare 拦 403——请求带浏览器头，403 拦截页时自动换域名（apihub.agnes-ai.cn/.com 互换）重试一次，仍失败界面明说被拦截。",
   "patches": [
     {
-      "fromVersionCode": 2026121588,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
+      "fromVersionCode": 2026121589,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 2167264
+      "patchSizeBytes": 630728
+    },
+    {
+      "fromVersionCode": 2026121588,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121590.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121590.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121590.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 2173052
     },
     {
       "fromVersionCode": 2026121587,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121589.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121590.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121589.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121589.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121590.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121590.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 2743776
-    },
-    {
-      "fromVersionCode": 2026121586,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121589.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121589.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121589.vcdiff.b64.part01"
-      ],
-      "patchSizeBytes": 2764868
+      "patchSizeBytes": 2727576
     }
   ]
 }
