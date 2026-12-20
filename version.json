@@ -1,42 +1,42 @@
 {
-  "versionCode": 2026121588,
-  "versionName": "1.7.87-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121588.vcdiff.b64.part00",
+  "versionCode": 2026121589,
+  "versionName": "1.7.88-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121588.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121588.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 2728920,
-  "sha256": "a032e23d7d5f3f28046092b063bc77ff2b4cd53c658d23e4b84a5101d6d20ace",
-  "sizeBytes": 295831482,
-  "notes": "v88：画布——笔刷绘画引擎并入（多图层背景/主体/前景/细节，炭笔/铅笔/水彩/油画/钢笔模型按风格自选，比例1:1/4:3/3:4/16:9/9:16），设置笔记旁预览窗逐笔实时落笔动画，画完存相册。",
+  "patchSizeBytes": 2167264,
+  "sha256": "167587d1af836898581ddd1d210f34471a81df7d967c1feec8bd7639f85480a3",
+  "sizeBytes": 295839674,
+  "notes": "v89：修画布一秒假画完——请求失败/模型没返回指令时界面显示具体原因（接口/模型/回复头），不再覆盖成画完了；流式无指令自动非流式重试，截断 JSON 捞已生成指令，思考通道指令也认。",
   "patches": [
     {
-      "fromVersionCode": 2026121587,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121588.vcdiff.b64.part00",
+      "fromVersionCode": 2026121588,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121588.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121588.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121589.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 2728920
+      "patchSizeBytes": 2167264
+    },
+    {
+      "fromVersionCode": 2026121587,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121589.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121589.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121589.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 2743776
     },
     {
       "fromVersionCode": 2026121586,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121588.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121589.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121588.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121588.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121589.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121586-to-vc2026121589.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 2760556
-    },
-    {
-      "fromVersionCode": 2026121585,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121588.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121588.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121588.vcdiff.b64.part01"
-      ],
-      "patchSizeBytes": 2789680
+      "patchSizeBytes": 2764868
     }
   ]
 }
