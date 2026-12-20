@@ -1,31 +1,30 @@
 {
-  "versionCode": 2026121581,
-  "versionName": "1.7.80-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00",
+  "versionCode": 2026121582,
+  "versionName": "1.7.81-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121581-to-vc2026121582.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121581-to-vc2026121582.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 381896,
-  "sha256": "50b6ad34868d49d37837047baa28652c51a5c4b769c6b7db442670c2ee0b4fa6",
+  "patchSizeBytes": 330556,
+  "sha256": "39574f69bedbcb2b90a3b6bba9678e6db3cd3a72f28151b3f906133bb63086fe",
   "sizeBytes": 295593914,
-  "notes": "v81：接免费搜索——web_search 不再要登录 MiniMax，本地走 Bing/DuckDuckGo/360 免 key 搜索，结果喂回模型。",
+  "notes": "v82：免费搜索改国内源优先——必应国内版→360移动版→DuckDuckGo垫底，超时8秒，解析器按国内版页面结构修复。",
   "patches": [
     {
-      "fromVersionCode": 2026121580,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00",
+      "fromVersionCode": 2026121581,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121581-to-vc2026121582.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121581-to-vc2026121582.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 381896
+      "patchSizeBytes": 330556
     },
     {
-      "fromVersionCode": 2026121579,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121581.vcdiff.b64.part00",
+      "fromVersionCode": 2026121580,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121582.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121581.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121581.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121582.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 1736412
+      "patchSizeBytes": 370752
     }
   ]
 }
