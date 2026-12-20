@@ -25,6 +25,15 @@
         "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121582.vcdiff.b64.part00"
       ],
       "patchSizeBytes": 370752
+    },
+    {
+      "fromVersionCode": 2026121579,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121582.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121582.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121582.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 1734340
     }
   ]
 }
