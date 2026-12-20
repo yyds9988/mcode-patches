@@ -1,31 +1,43 @@
 {
-  "versionCode": 2026121585,
-  "versionName": "1.7.84-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121584-to-vc2026121585.vcdiff.b64.part00",
+  "versionCode": 2026121586,
+  "versionName": "1.7.85-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121586.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121584-to-vc2026121585.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121586.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121586.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 1154228,
-  "sha256": "eca5ad6611e78051b7e2ce40f8fb8eb43d10f3dc31e2aa2973680e5d42c2dbad",
-  "sizeBytes": 295593914,
-  "notes": "v85：插件市场 FFmpeg 卡片去掉开关，与其它工具卡统一只留 … 菜单（本地市场卡详情页也不给启停）；已装即启用，状态不动。",
+  "patchSizeBytes": 2586168,
+  "sha256": "d56f57f7a4cea35fc9a1076f9ad31dce79f2e999d49b181c94b7135bf5ef1c73",
+  "sizeBytes": 295737274,
+  "notes": "v86：设置里加「笔记」：本地 Markdown/纯文本新建/删除/搜索；百度网盘同步（填 AppKey/SecretKey/应用名称，登录授权，自动+手动同步，冲突新者胜）。",
   "patches": [
     {
-      "fromVersionCode": 2026121584,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121584-to-vc2026121585.vcdiff.b64.part00",
+      "fromVersionCode": 2026121585,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121586.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121584-to-vc2026121585.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121586.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121585-to-vc2026121586.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1154228
+      "patchSizeBytes": 2586168
+    },
+    {
+      "fromVersionCode": 2026121584,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121584-to-vc2026121586.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121584-to-vc2026121586.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121584-to-vc2026121586.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 2598756
     },
     {
       "fromVersionCode": 2026121579,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121585.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121586.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121585.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121585.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121586.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121586.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121586.vcdiff.b64.part02"
       ],
-      "patchSizeBytes": 2851240
+      "patchSizeBytes": 3681888
     }
   ]
 }
