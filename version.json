@@ -1,40 +1,42 @@
 {
-  "versionCode": 2026121590,
-  "versionName": "1.7.89-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00",
+  "versionCode": 2026121591,
+  "versionName": "1.7.90-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121591.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121591.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121591.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 630728,
-  "sha256": "5ce99806f1aabe2384fa8050031e25079d8d9ab2dbd4eea566879884877c7801",
-  "sizeBytes": 295839674,
-  "notes": "v90：修画布/聊天直连 Agnes 被 Cloudflare 拦 403——请求带浏览器头，403 拦截页时自动换域名（apihub.agnes-ai.cn/.com 互换）重试一次，仍失败界面明说被拦截。",
+  "patchSizeBytes": 2496172,
+  "sha256": "d38bb4f41d3e2dbf51ff6261c208ca95e7dd555e37d46efe59aebe86a2e2c4e6",
+  "sizeBytes": 295847866,
+  "notes": "v91：输出索引（context-mode 式）——bash/搜索/网页等长工具输出不整包进上下文，完整结果存本地 SQLite FTS5 全文索引，上下文只留头尾截断+ref，模型用 ctx_search 按关键词取关键段、ctx_read 按偏移读原文。设置「常规」有开关，默认开。",
   "patches": [
     {
-      "fromVersionCode": 2026121589,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00",
+      "fromVersionCode": 2026121590,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121591.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121590.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121591.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121591.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 630728
+      "patchSizeBytes": 2496172
+    },
+    {
+      "fromVersionCode": 2026121589,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121591.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121591.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121591.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 2502744
     },
     {
       "fromVersionCode": 2026121588,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121590.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121591.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121590.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121590.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121591.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121588-to-vc2026121591.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 2173052
-    },
-    {
-      "fromVersionCode": 2026121587,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121590.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121590.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121587-to-vc2026121590.vcdiff.b64.part01"
-      ],
-      "patchSizeBytes": 2727576
+      "patchSizeBytes": 2596612
     }
   ]
 }
