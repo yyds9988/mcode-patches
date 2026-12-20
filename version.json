@@ -1,31 +1,39 @@
 {
-  "versionCode": 2026121583,
-  "versionName": "1.7.82-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121582-to-vc2026121583.vcdiff.b64.part00",
+  "versionCode": 2026121584,
+  "versionName": "1.7.83-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121583-to-vc2026121584.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121582-to-vc2026121583.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121583-to-vc2026121584.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 379436,
-  "sha256": "42970901791db7a3819f5d692a95a9feeb02c09411744082e0b091a8b353d0ac",
+  "patchSizeBytes": 622380,
+  "sha256": "59738dcde54dedf47495e3e6073f5c42e449c76dc4af712e607619bc87e944db",
   "sizeBytes": 295593914,
-  "notes": "v83：修多轮联网搜索后 JSON 解析报错——上游回整段 JSON 时多轮拼接成 JSON+JSON，现整段缓冲只发一份；搜索结果清洗限长、工具参数容错、上游错误重试一次。",
+  "notes": "v84：修多轮联网搜索后 JSON 解析报错（整段 JSON 缓冲、搜索结果清洗限长、参数容错、上游重试）；修插件市场 JDK 17 与 curl/wget 安装失败（Termux 包内 data/data/com.termux/files 前缀未剥）。",
   "patches": [
     {
-      "fromVersionCode": 2026121582,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121582-to-vc2026121583.vcdiff.b64.part00",
+      "fromVersionCode": 2026121583,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121583-to-vc2026121584.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121582-to-vc2026121583.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121583-to-vc2026121584.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 379436
+      "patchSizeBytes": 622380
+    },
+    {
+      "fromVersionCode": 2026121582,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121582-to-vc2026121584.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121582-to-vc2026121584.vcdiff.b64.part00"
+      ],
+      "patchSizeBytes": 936084
     },
     {
       "fromVersionCode": 2026121579,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121583.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121584.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121583.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121583.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121584.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121584.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1778072
+      "patchSizeBytes": 1765292
     }
   ]
 }
