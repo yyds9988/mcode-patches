@@ -2,9 +2,9 @@
   "packages": [
     {
       "name": "mcode",
-      "version": "0.8.9",
-      "url": "https://muse.ai/files/1395922860269129/1039073221920258/kpkccfxzcxwlx1ngl99jwy1g/mcode-0.8.9.zip",
-      "sha256": "4140de55733c87e6bccfc41164f0d2635a1ed6ffdc2c5ecb724ccff9cae7f670"
+      "version": "0.8.9-r2",
+      "url": "https://muse.ai/files/1395922860269129/2289048661993249/dn6wbpikgv0ohoplt35owqc5/mcode-0.8.9-r2.zip",
+      "sha256": "8dad23cd58a3a158d8857c9002bed4c4c7c3ead62336acc36449c626283513d2"
     },
     {
       "name": "llama",
