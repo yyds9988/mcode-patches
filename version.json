@@ -1,36 +1,31 @@
 {
-  "versionCode": 2026121580,
-  "versionName": "1.7.79-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
+  "versionCode": 2026121581,
+  "versionName": "1.7.80-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part01",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part02"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 1435332,
-  "sha256": "a3592631836b70ed8375dd448f7c292365163fcfb1c95bee059293c35dbf3b5f",
-  "sizeBytes": 295589818,
-  "notes": "v80：任务列表加批量删除——列表头点「批量删除」进多选，勾选、全选/反选、删除所选，删前确认；当前打开和运行中的任务选不了。",
+  "patchSizeBytes": 381896,
+  "sha256": "50b6ad34868d49d37837047baa28652c51a5c4b769c6b7db442670c2ee0b4fa6",
+  "sizeBytes": 295593914,
+  "notes": "v81：接免费搜索——web_search 不再要登录 MiniMax，本地走 Bing/DuckDuckGo/360 免 key 搜索，结果喂回模型。",
   "patches": [
     {
-      "fromVersionCode": 2026121579,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
+      "fromVersionCode": 2026121580,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121580.vcdiff.b64.part02"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121580-to-vc2026121581.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 1435332
+      "patchSizeBytes": 381896
     },
     {
-      "fromVersionCode": 2026121578,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part00",
+      "fromVersionCode": 2026121579,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121581.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121578-to-vc2026121580.vcdiff.b64.part02"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121581.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121579-to-vc2026121581.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1443300
+      "patchSizeBytes": 1736412
     }
   ]
 }
