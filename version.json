@@ -1,52 +1,45 @@
 {
-  "versionCode": 2026121592,
-  "versionName": "1.7.91-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part00",
+  "versionCode": 2026121593,
+  "versionName": "1.7.92-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121592-to-vc2026121593.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part01",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part02",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part03"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121592-to-vc2026121593.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 5902288,
-  "sha256": "961593b2ecce8d30700125eae3e008a5f7511e4abb5392752c75b8b4c90889d6",
-  "sizeBytes": 296134738,
-  "notes": "v92：小星接入——酷小狗悬浮宠物改名「小星」并入 MiniMax Code：既能在头像位置出现，也能当悬浮窗宠物用，功能全保留（聊天/识图/截屏识屏/冲浪/数字助理唤起/保活等）；输出就是 mcode 模型的输出内容，语音接口走 mcode 的，不用单填接口/模型，人设也用 mcode 的人设接口（小星名字/形象已写进去）；说话波动扩散过渡更自然，头像与悬浮窗都生效。",
+  "patchSizeBytes": 696084,
+  "sha256": "dd038abe06e022b4641de1c2ddafd9a5e3d20598fd136709f4116b59393b86e7",
+  "sizeBytes": 296085387,
+  "notes": "v93：修模型配置脱节——设置页配好的接口/模型与发送读的配置两份存储脱节时，普通聊天报「还没配模型接口」、全能模式报 defaultModel is not configured，输入栏还假装选好了。现启动/发送/打开模型菜单前自动对账同步，保存供应商时空模型/空接口不再覆盖当前选择，模型按钮不再假装已选。不用重填接口和模型。",
   "patches": [
     {
-      "fromVersionCode": 2026121591,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part00",
+      "fromVersionCode": 2026121592,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121592-to-vc2026121593.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121592.vcdiff.b64.part03"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121592-to-vc2026121593.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 5902288
+      "patchSizeBytes": 696084
+    },
+    {
+      "fromVersionCode": 2026121591,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121593.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121593.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121593.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121593.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121591-to-vc2026121593.vcdiff.b64.part03"
+      ],
+      "patchSizeBytes": 5848716
     },
     {
       "fromVersionCode": 2026121590,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121592.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121593.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121592.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121592.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121592.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121592.vcdiff.b64.part03",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121592.vcdiff.b64.part04"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121593.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121593.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121593.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121593.vcdiff.b64.part03",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121590-to-vc2026121593.vcdiff.b64.part04"
       ],
-      "patchSizeBytes": 6274780
-    },
-    {
-      "fromVersionCode": 2026121589,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121592.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121592.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121592.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121592.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121592.vcdiff.b64.part03",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121589-to-vc2026121592.vcdiff.b64.part04"
-      ],
-      "patchSizeBytes": 6261220
+      "patchSizeBytes": 6211236
     }
   ]
 }
