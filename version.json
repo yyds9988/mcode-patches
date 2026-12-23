@@ -1,43 +1,39 @@
 {
-  "versionCode": 2026121607,
-  "versionName": "1.7.106-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121607.vcdiff.b64.part00",
+  "versionCode": 2026121608,
+  "versionName": "1.7.107-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121607-to-vc2026121608.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121607.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121607.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121607-to-vc2026121608.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 1508204,
-  "sha256": "f95401198f8b773295599efc94231635d0b6a58b9add604fa71cb96c2a365bf2",
+  "patchSizeBytes": 540096,
+  "sha256": "a32fb05316ebba7203e5498ea17ba7ddd067630c4e3430e7e0a768d76325d514",
   "sizeBytes": 307268921,
-  "notes": "v107：修 Capy Dock 退出（execPath 垫片 libzccapyshim、日志镜像、退出不清安装、下载包缓存复用 files/cli/capy-dl 校验命中不重新下载并清理旧版本缓存）。",
+  "notes": "v108：修 Capy Dock passwd 崩溃（沙箱无 /etc/passwd，Node os.userInfo ENOENT；capy-shim 新增 getpwuid/getgrgid 等拦截返回 capy 用户，环境补 USER/LOGNAME=capy）。",
   "patches": [
     {
-      "fromVersionCode": 2026121606,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121607.vcdiff.b64.part00",
+      "fromVersionCode": 2026121607,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121607-to-vc2026121608.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121607.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121607.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121607-to-vc2026121608.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 1508204
+      "patchSizeBytes": 540096
+    },
+    {
+      "fromVersionCode": 2026121606,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121608.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121606-to-vc2026121608.vcdiff.b64.part00"
+      ],
+      "patchSizeBytes": 1495804
     },
     {
       "fromVersionCode": 2026121605,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121605-to-vc2026121607.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121605-to-vc2026121608.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121605-to-vc2026121607.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121605-to-vc2026121607.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121605-to-vc2026121608.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121605-to-vc2026121608.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1676384
-    },
-    {
-      "fromVersionCode": 2026121604,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121604-to-vc2026121607.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121604-to-vc2026121607.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121604-to-vc2026121607.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121604-to-vc2026121607.vcdiff.b64.part02"
-      ],
-      "patchSizeBytes": 4458660
+      "patchSizeBytes": 1684564
     }
   ]
 }
