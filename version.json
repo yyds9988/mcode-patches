@@ -1,43 +1,45 @@
 {
-  "versionCode": 2026121599,
-  "versionName": "1.7.98-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121599.vcdiff.b64.part00",
+  "versionCode": 2026121600,
+  "versionName": "1.7.99-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121599-to-vc2026121600.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121599.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121599-to-vc2026121600.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121599-to-vc2026121600.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 118772,
-  "sha256": "7b7db2eeb15c310dc1c21118b560b66f3593847ccbd68dea7af9755a14393ccc",
-  "sizeBytes": 296314962,
-  "notes": "v99：小星眼睛换成独立版小星（vc3 星光赛博萌感）的眼睛——蓝黑光泽核心、底部青紫反光、双高光点，头像框和悬浮窗同步；其它不动。",
+  "patchSizeBytes": 2343180,
+  "sha256": "f5fb2ea0316ea1ed602475a15117296b2e3ef2b36a5b7a274148da9f5478bf20",
+  "sizeBytes": 296310866,
+  "notes": "v100：OrbPet 毛绒球宠物并入替换小星——头像框与悬浮窗同一只毛球（毛绒球真实细毛、棕色礼帽、平顶眼、无嘴、待机呼吸/表情轮换、说话跟响度），悬浮窗功能全保留，模型走 mcode 当前模型同流、语音走 mcode 自带 Edge/MiMo 不用单填、人设走 AGENTS.md、选图/截屏/冲浪走 DirectChat；设置外观改礼帽颜色+毛绒球 12 色。",
   "patches": [
     {
-      "fromVersionCode": 2026121598,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121599.vcdiff.b64.part00",
+      "fromVersionCode": 2026121599,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121599-to-vc2026121600.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121599.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121599-to-vc2026121600.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121599-to-vc2026121600.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 118772
+      "patchSizeBytes": 2343180
+    },
+    {
+      "fromVersionCode": 2026121598,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121600.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121600.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121600.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121598-to-vc2026121600.vcdiff.b64.part02"
+      ],
+      "patchSizeBytes": 3950556
     },
     {
       "fromVersionCode": 2026121597,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121599.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121600.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121599.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121599.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121599.vcdiff.b64.part02"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121600.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121600.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121600.vcdiff.b64.part02",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121597-to-vc2026121600.vcdiff.b64.part03"
       ],
-      "patchSizeBytes": 3260072
-    },
-    {
-      "fromVersionCode": 2026121596,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121596-to-vc2026121599.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121596-to-vc2026121599.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121596-to-vc2026121599.vcdiff.b64.part01",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121596-to-vc2026121599.vcdiff.b64.part02",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121596-to-vc2026121599.vcdiff.b64.part03"
-      ],
-      "patchSizeBytes": 4899420
+      "patchSizeBytes": 5501728
     }
   ]
 }
