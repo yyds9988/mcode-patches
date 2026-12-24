@@ -1,40 +1,39 @@
 {
-  "versionCode": 2026121625,
-  "versionName": "1.7.124-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121625.vcdiff.b64.part00",
+  "versionCode": 2026121626,
+  "versionName": "1.7.125-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121625.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 818724,
-  "sha256": "0a158b597cf1ef4e3d303f5574319b81e87a0477e80f6c965d05404094e7f8fd",
-  "sizeBytes": 307691152,
-  "notes": "v125：Capy 配对后任务页 /new 白屏修。主区高度塌陷判定扩到任务页与任意应用页（旧版只认设置页，/new 主区 361x0 没人救援）；救援撑 sidebar 祖先链与任务输入框；汉化观察器同时守 viewport meta，SPA 跳转站点重置 meta 后补回桌面 1280 定宽缩放，视口打回手机宽按路由重载一次；救援防抖防 ResizeObserver 循环；诊断输入框计数含 textarea。配对链路不动。",
+  "patchSizeBytes": 673308,
+  "sha256": "777ca3416e6a5270edd74e697703b82fd732fe3e7ddf3292e3d78c481b3707a7",
+  "sizeBytes": 307691080,
+  "notes": "v126：Capy填配对码弹窗锚定可视区上部，点粘贴键盘弹出不再跑到最底部被挡。",
   "patches": [
     {
-      "fromVersionCode": 2026121624,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121625.vcdiff.b64.part00",
+      "fromVersionCode": 2026121625,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121625.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 818724
+      "patchSizeBytes": 673308
+    },
+    {
+      "fromVersionCode": 2026121624,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121626.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121626.vcdiff.b64.part00"
+      ],
+      "patchSizeBytes": 819368
     },
     {
       "fromVersionCode": 2026121623,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121625.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121626.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121625.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121625.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121626.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121626.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 2516032
-    },
-    {
-      "fromVersionCode": 2026121622,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121625.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121625.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121625.vcdiff.b64.part01"
-      ],
-      "patchSizeBytes": 2530448
+      "patchSizeBytes": 2527832
     }
   ]
 }
