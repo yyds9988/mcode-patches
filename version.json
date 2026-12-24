@@ -1,38 +1,42 @@
 {
-  "versionCode": 2026121622,
-  "versionName": "1.7.121-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121622.vcdiff.b64.part00",
+  "versionCode": 2026121623,
+  "versionName": "1.7.122-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121622.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 1222312,
-  "sha256": "20205327dbc9306f1bea0419c1ed93713c6732cc3cf83be9db7d614350ac5cb6",
-  "sizeBytes": 307666504,
-  "notes": "v122：自然断句+语速五档，重点本地 NeuTTS Mini。断句统一一套：句末标点断句、连续标点与收尾符号归本句、短句合并、长句按逗号降级、停顿按标点分级（句号320/省略号260/分号冒号220/逗号130/段末+280ms）；本地句级合成块间插静音，流式自动朗读/毛球气泡/播客句间插静音且气泡不提前跳，MiMo 同套切分。语速滑杆 5% 步进吸附，1.00/1.05/1.10/1.15/1.20 五档显示两位小数，本地走 WSOLA 保音调精确生效，Edge 同五档；MiMo 无数值语速。",
+  "patchSizeBytes": 1705304,
+  "sha256": "8cf609bc7cd8e88367e8e832fd9f98f952f1bb44d7f7ccabd51d687cebc9b6a1",
+  "sizeBytes": 307674696,
+  "notes": "v123：修 Capy 设备页点 Pair a device 没弹窗。弹窗内容在但高度塌成 1px（512x1），常驻弹窗救援撑高居中、祖先链撑开、遮罩不挡点击，填码框可点可输入；touch-action 禁双击缩放、viewport meta 幂等不重置缩放，点两下页面不再突然变大；诊断补弹窗状态/层级/框数，展开或复制诊断时现测。",
   "patches": [
     {
-      "fromVersionCode": 2026121621,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121622.vcdiff.b64.part00",
+      "fromVersionCode": 2026121622,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121622.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1222312
+      "patchSizeBytes": 1705304
+    },
+    {
+      "fromVersionCode": 2026121621,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121623.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121623.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121623.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 2222340
     },
     {
       "fromVersionCode": 2026121620,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121622.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121623.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121622.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121623.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121623.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1306308
-    },
-    {
-      "fromVersionCode": 2026121619,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121619-to-vc2026121622.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121619-to-vc2026121622.vcdiff.b64.part00"
-      ],
-      "patchSizeBytes": 1308448
+      "patchSizeBytes": 2217468
     }
   ]
 }
