@@ -1,39 +1,42 @@
 {
-  "versionCode": 2026121626,
-  "versionName": "1.7.125-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00",
+  "versionCode": 2026121627,
+  "versionName": "1.7.126-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121626-to-vc2026121627.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121626-to-vc2026121627.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121626-to-vc2026121627.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 673308,
-  "sha256": "777ca3416e6a5270edd74e697703b82fd732fe3e7ddf3292e3d78c481b3707a7",
-  "sizeBytes": 307691080,
-  "notes": "v126：Capy填配对码弹窗锚定可视区上部，点粘贴键盘弹出不再跑到最底部被挡。",
+  "patchSizeBytes": 2477664,
+  "sha256": "b3bb424f9bc345bf216f3096948a4c40dff0c199bd6d4d7f69b8dbef0a883ecf",
+  "sizeBytes": 307711560,
+  "notes": "v127：Capy网页已批准但确认配对点不了修。旧判定见Waiting for approval一票否决，问句在旧行下永远禁用；改为比位置认问句+折行拼平+yn变体，一键批准成功信号回Dock，批准后10秒/出码45秒手动确认兜底，状态文案说清等什么，换新码清旧批准。",
   "patches": [
     {
-      "fromVersionCode": 2026121625,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00",
+      "fromVersionCode": 2026121626,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121626-to-vc2026121627.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121626.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121626-to-vc2026121627.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121626-to-vc2026121627.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 673308
+      "patchSizeBytes": 2477664
+    },
+    {
+      "fromVersionCode": 2026121625,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121627.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121627.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121625-to-vc2026121627.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 2490520
     },
     {
       "fromVersionCode": 2026121624,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121626.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121627.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121626.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121627.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121624-to-vc2026121627.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 819368
-    },
-    {
-      "fromVersionCode": 2026121623,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121626.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121626.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121626.vcdiff.b64.part01"
-      ],
-      "patchSizeBytes": 2527832
+      "patchSizeBytes": 2510692
     }
   ]
 }
