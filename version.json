@@ -1,42 +1,43 @@
 {
-  "versionCode": 2026121623,
-  "versionName": "1.7.122-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
+  "versionCode": 2026121624,
+  "versionName": "1.7.123-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121624.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part01"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121624.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121624.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 1705304,
-  "sha256": "8cf609bc7cd8e88367e8e832fd9f98f952f1bb44d7f7ccabd51d687cebc9b6a1",
-  "sizeBytes": 307674696,
-  "notes": "v123：修 Capy 设备页点 Pair a device 没弹窗。弹窗内容在但高度塌成 1px（512x1），常驻弹窗救援撑高居中、祖先链撑开、遮罩不挡点击，填码框可点可输入；touch-action 禁双击缩放、viewport meta 幂等不重置缩放，点两下页面不再突然变大；诊断补弹窗状态/层级/框数，展开或复制诊断时现测。",
+  "patchSizeBytes": 2527872,
+  "sha256": "a7c20efb265826e7f158523524fe3ccbf8765e3b421814f31f69fc4c99436bf8",
+  "sizeBytes": 307686984,
+  "notes": "v124：Capy 配对批准走通。一键填码批准按钮（自动跳 link 页、填码、点批准，结果回界面提示，不用粘贴不用找按钮）；配对导航整页跳转不再停聊天页；弹窗样式不再全局拉伸变形、输入框可选中粘贴；确认配对按钮常驻可见，等批准时禁用注明。",
   "patches": [
     {
-      "fromVersionCode": 2026121622,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
+      "fromVersionCode": 2026121623,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121624.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121623.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121624.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121623-to-vc2026121624.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 1705304
+      "patchSizeBytes": 2527872
+    },
+    {
+      "fromVersionCode": 2026121622,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121624.vcdiff.b64.part00",
+      "patchParts": [
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121624.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121622-to-vc2026121624.vcdiff.b64.part01"
+      ],
+      "patchSizeBytes": 2526696
     },
     {
       "fromVersionCode": 2026121621,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121623.vcdiff.b64.part00",
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121624.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121623.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121623.vcdiff.b64.part01"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121624.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121624.vcdiff.b64.part01",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121621-to-vc2026121624.vcdiff.b64.part02"
       ],
-      "patchSizeBytes": 2222340
-    },
-    {
-      "fromVersionCode": 2026121620,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121623.vcdiff.b64.part00",
-      "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121623.vcdiff.b64.part00",
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121620-to-vc2026121623.vcdiff.b64.part01"
-      ],
-      "patchSizeBytes": 2217468
+      "patchSizeBytes": 3034836
     }
   ]
 }
