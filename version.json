@@ -1,22 +1,22 @@
 {
-  "versionCode": 2026121645,
-  "versionName": "1.7.144-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00",
+  "versionCode": 2026121646,
+  "versionName": "1.7.145-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121645-to-vc2026121646.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121645-to-vc2026121646.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 1537600,
-  "sha256": "6edcf25c53281051e7ca15781cdc141b30c3988929c1a328d76807e0995ec7a8",
-  "sizeBytes": 301475021,
-  "notes": "v145：全局 JDK 的 bin/java 等换成启动器链接并在引擎启动时刷新，$JAVA_HOME/bin/java 能直接跑（d8/apksigner 脚本绕开 PATH 时不再撞数据目录执行禁）；工具行展开区参数显示反转义后的命令，不再露原始 JSON 转义和 description 尾巴。",
+  "patchSizeBytes": 1421752,
+  "sha256": "bcc09e309fce49f22d8d180f6aa0368e1908a6698dd6f9156b51a0f09c17c733",
+  "sizeBytes": 301425670,
+  "notes": "v146：修发图识别不了——模型输入模态（界面勾的图片/视频/PDF）透传进引擎 config.yaml modalities，已知视觉模型（Ling flash、glm-5.4、agnes、minimax-m、Muse-Glimmer 等）默认带 image，图片真进模型请求；prompt 出错时错误全文进日志。",
   "patches": [
     {
-      "fromVersionCode": 2026121644,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00",
+      "fromVersionCode": 2026121645,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121645-to-vc2026121646.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121645-to-vc2026121646.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 1537600
+      "patchSizeBytes": 1421752
     }
   ]
 }
