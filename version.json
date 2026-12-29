@@ -1,22 +1,24 @@
 {
-  "versionCode": 2026121642,
-  "versionName": "1.7.141-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00",
+  "versionCode": 2026121643,
+  "versionName": "1.7.142-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121642-to-vc2026121643.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121642-to-vc2026121643.vcdiff.b64.part00",
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121642-to-vc2026121643.vcdiff.b64.part01"
   ],
-  "patchSizeBytes": 2095292,
-  "sha256": "659976f891a3688c2d40d35165a5d743a39c9e317b4eb878c980c4364909a070",
-  "sizeBytes": 305644677,
-  "notes": "v142：思考流式展开、思考结束（正文开始）自动折叠，思考+工具组跑完自动收起，用户手动开合优先。freepi不回思考为上游问题（Chatbox同样）。",
+  "patchSizeBytes": 4915392,
+  "sha256": "f2224e64b4c8a6b82eca6df56c8e2d9294f4b452692ebf2c5313399dcc34c80e",
+  "sizeBytes": 301475045,
+  "notes": "v143：附件随文字一起发送（此前能选但发送被清掉）；+菜单新增相册图片直达系统照片选择器；图片进引擎ACP image块/直连三协议image块，非图片附件落盘给路径，气泡显示缩略图。",
   "patches": [
     {
-      "fromVersionCode": 2026121641,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00",
+      "fromVersionCode": 2026121642,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121642-to-vc2026121643.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121642-to-vc2026121643.vcdiff.b64.part00",
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121642-to-vc2026121643.vcdiff.b64.part01"
       ],
-      "patchSizeBytes": 2095292
+      "patchSizeBytes": 4915392
     }
   ]
 }
