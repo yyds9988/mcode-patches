@@ -1,22 +1,22 @@
 {
-  "versionCode": 2026121640,
-  "versionName": "1.7.139-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121639-to-vc2026121640.vcdiff.b64.part00",
+  "versionCode": 2026121641,
+  "versionName": "1.7.140-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121639-to-vc2026121640.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 1576800,
-  "sha256": "eadca51a8f09de7894472fff8652d6c7422a72b60c8f5cc69fba13360dcc25d4",
+  "patchSizeBytes": 2065096,
+  "sha256": "b4bfa5e5933c7e6e2990efbb0fdad4fee6f7ba1ec4a6f49407805635f425dd0d",
   "sizeBytes": 305644773,
-  "notes": "v140：修流式攒流（SSE注释首行误判整段），思考内容流式适配（字段归一/整段带思考/DeepSeek直连thinking），日志不再被timer刷屏。",
+  "notes": "v141：修SSE事件分隔符被吞导致整条流攒到结束才出（思考/正文/工具全攒），模型请求禁gzip攒块，思考与工具行默认展开，工具输出读rawOutput，日志补路径与首字耗时。",
   "patches": [
     {
-      "fromVersionCode": 2026121639,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121639-to-vc2026121640.vcdiff.b64.part00",
+      "fromVersionCode": 2026121640,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121639-to-vc2026121640.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 1576800
+      "patchSizeBytes": 2065096
     }
   ]
 }
