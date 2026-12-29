@@ -1,22 +1,22 @@
 {
-  "versionCode": 2026121644,
-  "versionName": "1.7.143-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121643-to-vc2026121644.vcdiff.b64.part00",
+  "versionCode": 2026121645,
+  "versionName": "1.7.144-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121643-to-vc2026121644.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 2486100,
-  "sha256": "5ce5270136eaac6d36ed15f6d60ea547e75c94647ce631c5ca6673bbd9a22b95",
-  "sizeBytes": 301470853,
-  "notes": "v144：工具调用跑完自动折叠成一行（此前单个工具行默认展开永不收起，运行命令参数+输出一大块挂着）；跑的时候展开、等确认露着，手动点过开合尊重选择。",
+  "patchSizeBytes": 1537600,
+  "sha256": "6edcf25c53281051e7ca15781cdc141b30c3988929c1a328d76807e0995ec7a8",
+  "sizeBytes": 301475021,
+  "notes": "v145：全局 JDK 的 bin/java 等换成启动器链接并在引擎启动时刷新，$JAVA_HOME/bin/java 能直接跑（d8/apksigner 脚本绕开 PATH 时不再撞数据目录执行禁）；工具行展开区参数显示反转义后的命令，不再露原始 JSON 转义和 description 尾巴。",
   "patches": [
     {
-      "fromVersionCode": 2026121643,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121643-to-vc2026121644.vcdiff.b64.part00",
+      "fromVersionCode": 2026121644,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121643-to-vc2026121644.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121644-to-vc2026121645.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 2486100
+      "patchSizeBytes": 1537600
     }
   ]
 }
