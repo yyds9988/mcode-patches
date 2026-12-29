@@ -1,22 +1,22 @@
 {
-  "versionCode": 2026121641,
-  "versionName": "1.7.140-mod",
-  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00",
+  "versionCode": 2026121642,
+  "versionName": "1.7.141-mod",
+  "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00",
   "patchParts": [
-    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00"
+    "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00"
   ],
-  "patchSizeBytes": 2065096,
-  "sha256": "b4bfa5e5933c7e6e2990efbb0fdad4fee6f7ba1ec4a6f49407805635f425dd0d",
-  "sizeBytes": 305644773,
-  "notes": "v141：修SSE事件分隔符被吞导致整条流攒到结束才出（思考/正文/工具全攒），模型请求禁gzip攒块，思考与工具行默认展开，工具输出读rawOutput，日志补路径与首字耗时。",
+  "patchSizeBytes": 2095292,
+  "sha256": "659976f891a3688c2d40d35165a5d743a39c9e317b4eb878c980c4364909a070",
+  "sizeBytes": 305644677,
+  "notes": "v142：思考流式展开、思考结束（正文开始）自动折叠，思考+工具组跑完自动收起，用户手动开合优先。freepi不回思考为上游问题（Chatbox同样）。",
   "patches": [
     {
-      "fromVersionCode": 2026121640,
-      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00",
+      "fromVersionCode": 2026121641,
+      "patchUrl": "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00",
       "patchParts": [
-        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121640-to-vc2026121641.vcdiff.b64.part00"
+        "https://raw.githubusercontent.com/yyds9988/mcode-patches/main/ZCode-vc2026121641-to-vc2026121642.vcdiff.b64.part00"
       ],
-      "patchSizeBytes": 2065096
+      "patchSizeBytes": 2095292
     }
   ]
 }
